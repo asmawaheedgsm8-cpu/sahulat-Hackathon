@@ -1,4 +1,5 @@
-# Sahulat — Smart Booking Manager & Cost Estimator
+ 🚀 **Live Deployed App:** [Sahulat Smart Booking Manager](https://sahulat-hackathon-jkqegnn4kljwkkxdatyqtk.streamlit.app/)
+ # Sahulat — Smart Booking Manager & Cost Estimator
 **Track:** AI & Data Science (Basic Level) — FemHack 2026
 
 ## Problem Statement
